@@ -2,8 +2,8 @@
 Numéro des US| Titre |
 --- | ------------- |
 US01 | [En tant qu'utilisateur, je souhaite pouvoir créer un compte afin avoir d'avoir mon propre calendrier sur le site](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US01) |
-US02 | [En tant qu'utilisateur, je souhaite pouvoir me connecter sur le site afin d'accéder à mon propre calendrier](https://github.com/Antho3004/TFE-2024/wiki/US02#en-tant-quutilisateur-je-souhaite-pouvoir-me-connecter-sur-le-site-afin-dacc%C3%A9der-%C3%A0-mon-propre-calendrier) |
-US03 | [En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe afin d'avoir toujours accès à mon compte](https://github.com/Antho3004/TFE-2024/wiki/US03#en-tant-quutilisateur-je-souhaite-pouvoir-r%C3%A9initialiser-mon-mot-de-passe-afin-davoir-toujours-acc%C3%A8s-%C3%A0-mon-compte) |
+US02 | [En tant qu'utilisateur, je souhaite pouvoir me connecter sur le site afin d'accéder à mon propre calendrier](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US02) |
+US03 | [En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe afin d'avoir toujours accès à mon compte](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US03) |
 US04 | [En tant qu'utilisateur, je souhaite avoir des types de réveils déjà prédéfinie afin de rapidement ajouter sur le calendrier](https://github.com/Antho3004/TFE-2024/wiki/US04#en-tant-quutilisateur-je-souhaite-avoir-des-types-de-r%C3%A9veils-d%C3%A9j%C3%A0-pr%C3%A9d%C3%A9finie-afin-de-rapidement-ajouter-sur-le-calendrier) |
 US05 | [En tant qu'utilisateur, je souhaite pouvoir glisser & déposer un type de réveil afin de l'ajouter au calendrier](https://github.com/Antho3004/TFE-2024/wiki/US05#en-tant-quutilisateur-je-souhaite-pouvoir-drag--drop-un-type-de-r%C3%A9veil-afin-de-lajouter-au-calendrier) |
 US06 | [En tant qu'utilisateur, je souhaite qu'une petite fenêtre s'ouvre avec plusieurs options après avoir glissé un type de réveil sur un jour du calendrier](https://github.com/Antho3004/TFE-2024/wiki/US06#en-tant-quutilisateur-je-souhaite-avoir-plusieurs-choix-apr%C3%A8s-avoir-d%C3%A9pos%C3%A9-un-type-de-r%C3%A9veil-sur-un-jour) |
