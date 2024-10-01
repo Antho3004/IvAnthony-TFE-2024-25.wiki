@@ -1,7 +1,7 @@
 ## Les User Stories principaux 
 Numéro des US| Titre |
 --- | ------------- |
-US01 | [En tant qu'utilisateur, je souhaite pouvoir créer un compte afin avoir d'avoir mon propre calendrier sur le site](https://github.com/Antho3004/TFE-2024/wiki/US01#en-tant-quutilisateur-je-souhaite-pouvoir-cr%C3%A9er-un-compte-afin-avoir-davoir-mon-propre-calendrier-sur-le-site) |
+US01 | [En tant qu'utilisateur, je souhaite pouvoir créer un compte afin avoir d'avoir mon propre calendrier sur le site](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US01) |
 US02 | [En tant qu'utilisateur, je souhaite pouvoir me connecter sur le site afin d'accéder à mon propre calendrier](https://github.com/Antho3004/TFE-2024/wiki/US02#en-tant-quutilisateur-je-souhaite-pouvoir-me-connecter-sur-le-site-afin-dacc%C3%A9der-%C3%A0-mon-propre-calendrier) |
 US03 | [En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe afin d'avoir toujours accès à mon compte](https://github.com/Antho3004/TFE-2024/wiki/US03#en-tant-quutilisateur-je-souhaite-pouvoir-r%C3%A9initialiser-mon-mot-de-passe-afin-davoir-toujours-acc%C3%A8s-%C3%A0-mon-compte) |
 US04 | [En tant qu'utilisateur, je souhaite avoir des types de réveils déjà prédéfinie afin de rapidement ajouter sur le calendrier](https://github.com/Antho3004/TFE-2024/wiki/US04#en-tant-quutilisateur-je-souhaite-avoir-des-types-de-r%C3%A9veils-d%C3%A9j%C3%A0-pr%C3%A9d%C3%A9finie-afin-de-rapidement-ajouter-sur-le-calendrier) |
