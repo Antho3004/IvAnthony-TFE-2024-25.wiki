@@ -1,4 +1,7 @@
-## Les User Stories principaux 
+## Les User Stories principaux
+
+Les User Stories sont classé par ordre de priorité
+ 
 Numéro des US| Titre |
 --- | ------------- |
 US01 | [En tant qu'utilisateur, je souhaite pouvoir créer un compte afin avoir d'avoir mon propre calendrier sur le site](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US01) |
