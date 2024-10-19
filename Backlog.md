@@ -16,7 +16,7 @@ US09 | [En tant qu'utilisateur, je souhaite que le réveil sonne à répétition
 US10 | [En tant qu'utilisateur, je souhaite avoir une diminution de la luminosité de l'écran du réveil la nuit afin de protéger mes yeux](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US10) | 2
 US11 | [En tant qu'utilisateur, je souhaite que le réveil possède une batterie afin de continuer à fonctionner en cas de coupure de courant](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US11) | 2
 US12 | [En tant qu'utilisateur, je souhaite personnaliser la sonnerie du réveil afin de l'adapter à mes gouts](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US12) | 3
-US13 | [En tant qu'utilisateur, je souhaite que le volume du réveil augmente au fur et à mesure afin d'être assuré de me réveiller](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US13) | 4
+US13 | [En tant qu'utilisateur, je souhaite que le volume du réveil augmente au fur et à mesure afin d'être assuré de me réveiller](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US13) | 3
 US14 | [En tant qu'utilisateur, je souhaite que l'alarme se répète quelques minutes après avoir sonné une première fois si le réveil n'a pas été désactivé afin d'avoir d'être sûr de me réveiller](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US14) | 3
 US15 | [En tant qu'utilisateur, je souhaite avoir une aube artificielle afin de ne pas me cogner la nuit](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US15) | 3
 US16 | [En tant qu'utilisateur, je souhaite avoir une diminution de la lumière bleue du réveil le soir afin de me protéger un minimum mes yeux](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US16) | 2
