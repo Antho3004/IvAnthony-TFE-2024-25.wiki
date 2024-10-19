@@ -5,7 +5,7 @@ US01 | [En tant qu'utilisateur, je souhaite pouvoir créer un compte afin avoir 
 US02 | [En tant qu'utilisateur, je souhaite pouvoir me connecter sur le site afin d'accéder à mon propre calendrier](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US02) |
 US03 | [En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe afin d'avoir toujours accès à mon compte](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US03) |
 US04 | [En tant qu'utilisateur, je souhaite pouvoir ajouter des heures de réveil sur le calendrier afin de me réveille à temps](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US04) |
-US05 | [En tant qu'utilisateur, je souhaite pouvoir modifier un type de réveil](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US05#en-tant-quutilisateur-je-souhaite-pouvoir-modifier-un-type-de-r%C3%A9veil) |
+US05 | [En tant qu'utilisateur, je souhaite pouvoir modifier un type de réveil](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US05) |
 US06 | [En tant qu'utilisateur, je souhaite pouvoir supprimer un type de réveil sur le calendrier afin de ne pas me réveille à l'heure programmé initialement](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US08) |
 US07 | [En tant qu'utilisateur, je souhaite avoir l'heure sur le réveil afin de connaitre l'heure](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US09) |
 US08 | [En tant qu'utilisateur, je souhaite avoir l'heure du prochain réveil sur le réveil afin de savoir si je dois le laisser](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US10) |
