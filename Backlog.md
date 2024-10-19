@@ -24,8 +24,8 @@ US17 | [En tant qu'utilisateur, je souhaite avoir une gestion de réveille pour 
 
 
 ## Les User Stories bonus
-Numéro des US | Titre |
---- | ------------- |
+Numéro des US | Titre | Complexité (sur 5) |
+--- | ------------- | ---------------------- |
 US18 | [En tant qu'utilisateur, je souhaite avoir un suivi de qualité de sommeil afin de mieux connaitre mon sommeil](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US18) | 5
 US19 | [En tant qu'utilisateur, je souhaite pouvoir lier mon compte à des applications de santé et bien-être afin d'avoir des données supplémentaires](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US19) | 4
 US20 | [En tant qu'utilisateur, je souhaite pouvoir utiliser l'application sur un smartphone afin de permettre de gérer le calendrier à l'extérieur ou sans devoir à allumer mon ordinateur](https://github.com/Antho3004/IvAnthony-TFE-2024-25/wiki/US20) | 3
